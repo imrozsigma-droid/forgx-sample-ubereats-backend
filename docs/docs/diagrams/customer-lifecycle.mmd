@@ -1,0 +1,10 @@
+flowchart TD
+    %% Customer Lifecycle Flowchart
+
+    active(["🟢 Active"])
+    inactive[["🔴 Inactive"]]
+
+    active -->|"inactive\n[admin]"| inactive
+
+    style active fill:#d4edda,stroke:#28a745,stroke-width:2px
+    style inactive fill:#f8d7da,stroke:#dc3545,stroke-width:2px

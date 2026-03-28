@@ -1,0 +1,14 @@
+flowchart TD
+    %% Order Lifecycle Flowchart
+
+    completed(["🟢 Completed"])
+    paid["Paid"]
+    pending["Pending"]
+    shipped["Shipped"]
+
+    paid -->|"shipped\n[admin]"| shipped
+    pending -->|"paid\n[admin]"| paid
+    shipped -->|"completed\n[admin]"| completed
+
+    style completed fill:#d4edda,stroke:#28a745,stroke-width:2px
+    style completed fill:#f8d7da,stroke:#dc3545,stroke-width:2px

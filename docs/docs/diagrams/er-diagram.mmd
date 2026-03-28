@@ -1,0 +1,110 @@
+erDiagram
+    customer {
+        uuid id PK
+        uuid tenant_id
+        uuid owner_id
+        varchar name
+        varchar status
+        timestamp created_at
+        timestamp updated_at
+        uuid created_by
+    }
+
+    delivery {
+        uuid id PK
+        uuid tenant_id
+        uuid owner_id
+        varchar name
+        varchar status
+        timestamp created_at
+        timestamp updated_at
+        uuid created_by
+    }
+
+    driver {
+        uuid id PK
+        uuid tenant_id
+        uuid owner_id
+        varchar name
+        varchar status
+        timestamp created_at
+        timestamp updated_at
+        uuid created_by
+    }
+
+    menu {
+        uuid id PK
+        uuid tenant_id
+        uuid owner_id
+        varchar name
+        varchar status
+        timestamp created_at
+        timestamp updated_at
+        uuid created_by
+    }
+
+    notification {
+        uuid id PK
+        uuid tenant_id
+        uuid owner_id
+        varchar name
+        varchar status
+        timestamp created_at
+        timestamp updated_at
+        uuid created_by
+    }
+
+    order {
+        uuid id PK
+        uuid tenant_id
+        uuid owner_id
+        varchar name
+        varchar status
+        timestamp created_at
+        timestamp updated_at
+        uuid created_by
+    }
+
+    payment {
+        uuid id PK
+        uuid tenant_id
+        uuid owner_id
+        varchar name
+        varchar status
+        timestamp created_at
+        timestamp updated_at
+        uuid created_by
+    }
+
+    restaurant {
+        uuid id PK
+        uuid tenant_id
+        uuid owner_id
+        varchar name
+        varchar status
+        timestamp created_at
+        timestamp updated_at
+        uuid created_by
+    }
+
+    revenue {
+        uuid id PK
+        uuid tenant_id
+        uuid owner_id
+        varchar name
+        varchar status
+        timestamp created_at
+        timestamp updated_at
+        uuid created_by
+    }
+
+
+    tenant ||--o{ customer : "owns"
+    tenant ||--o{ delivery : "owns"
+    tenant ||--o{ driver : "owns"
+    tenant ||--o{ menu : "owns"
+    tenant ||--o{ notification : "owns"
+    tenant ||--o{ order : "owns"
+    tenant ||--o{ payment : "owns"
+    tenant ||--o{ restaurant : "owns"
+    tenant ||--o{ revenue : "owns"

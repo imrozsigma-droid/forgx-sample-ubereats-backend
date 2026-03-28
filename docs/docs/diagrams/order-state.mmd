@@ -1,0 +1,10 @@
+stateDiagram-v2
+    direction LR
+
+    [*] --> completed
+
+    paid --> shipped : shipped
+    pending --> paid : paid
+    shipped --> completed : completed
+
+    completed --> [*]

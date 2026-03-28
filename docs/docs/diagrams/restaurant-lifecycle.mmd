@@ -1,0 +1,10 @@
+flowchart TD
+    %% Restaurant Lifecycle Flowchart
+
+    active(["🟢 Active"])
+    archived[["🔴 Archived"]]
+
+    active -->|"archived\n[admin]"| archived
+
+    style active fill:#d4edda,stroke:#28a745,stroke-width:2px
+    style archived fill:#f8d7da,stroke:#dc3545,stroke-width:2px
